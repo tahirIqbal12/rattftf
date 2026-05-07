@@ -1,0 +1,17 @@
+{
+  "name": "dograt2-pro-panel",
+  "version": "2.0.0",
+  "description": "Professional Remote Control Panel",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "18.x"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2",
+    "node-telegram-bot-api": "^0.61.0"
+  }
+}
